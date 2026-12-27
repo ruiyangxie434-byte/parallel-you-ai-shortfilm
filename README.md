@@ -1,16 +1,19 @@
-# 平行时空的你
+# 平行时空的你 · Parallel You
 
-同一个人，相同的大学起点。在两个平行世界里，511与513因日常选择的不同，逐渐走向不同的人生轨迹。
+同一个人，相同的大学起点。在两个平行世界里，511与513因日常选择的不同，逐渐走向不同的人生轨迹。  
+Two versions of the same student start university. Over the next four years, small decisions take their lives in different directions.
 
-**四个古风小生 · 2026 WaytoAGI 1024 AI短剧参赛作品**
+**四个古风小生 · 2026 WaytoAGI 1024 AI短剧参赛作品**  
+An AI short film by a team of four for the 2026 WaytoAGI 1024 competition.
 
-![同一张脸 两条大学人生](assets/stills/interview.png)
+![同一张脸，两条大学人生。Two paths through university, one face.](assets/stills/interview.png)
 
-## 完整版
+## 完整版 / Full film
 
-影片约 **3分05秒**，分辨率 **2560 × 1440**。
+[下载页面 / Film release](https://github.com/ruiyangxie434-byte/parallel-you-ai-shortfilm/releases/tag/v1.0) · [剧本 / Screenplay](docs/story-draft.md) · [42 条分镜提示词 / 42 shot prompts](docs/shot-prompts.md) · [团队 / Credits](CREDITS.md)
 
-完整版作为 **Release附件** 提供，文件名为 parallel-you-full-1440p.mp4。打开仓库右侧的 **Releases** 即可下载。视频体积较大，因此与剧本、提示词等仓库资料分开存放。
+影片约 **3 分 05 秒**，分辨率 **2560 × 1440**。打开发布页，在 Assets 下选择 MP4 文件即可下载。  
+Download the **3 min 05 sec** film in **1440p** from the MP4 file under Assets on the release page.
 
 ## 故事
 
